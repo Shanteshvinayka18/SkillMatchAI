@@ -1,0 +1,6 @@
+.env
+/logs/*
+.log
+logs/
+.DS_Store*.log
+*.log
